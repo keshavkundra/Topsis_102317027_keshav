@@ -9,7 +9,7 @@ A Python implementation of the **TOPSIS (Technique for Order Preference by Simil
 Install the package from PyPI:
 
 ```bash
-pip install topsis-garv-102303555
+pip install topsis-keshav 102317027
 ```
 
 ## Usage
@@ -76,5 +76,6 @@ Email: kkundra_be23@thapar.edu
 
 ## License
 This project is licensed under the MIT License.
+
 
 
